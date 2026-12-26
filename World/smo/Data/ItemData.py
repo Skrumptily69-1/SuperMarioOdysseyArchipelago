@@ -257,36 +257,47 @@ class SMOItemData:
     jump = "Jump"
     double_jump = "Double Jump"
     triple_jump = "Triple Jump"
-    side_flip = "Side Flip"
     back_flip = "Back Flip"
     long_jump = "Long Jump"
-    wall_jump = "Wall Jump"
-    spin = "Spin"
-    spin_jump = "Spin Jump"
-    ground_pound = "Ground Pound"
+    vault = "Vault"
+    side_flip = "Side Flip"
     ground_pound_jump = "Ground Pound Jump"
-    cap_throw = "Cap Throw" # (Neutral Throw)
+    roll = "Roll"
+    roll_boost = "Roll Boost"
+    crouch = "Crouch"
+    ground_pound = "Ground Pound"
+    dive = "Dive"
+    spin = "Spin"
+    wall_jump = "Wall Jump"
+    ledge_grab = "Ledge Grab"
+    climb = "Climb"
+    swing = 'Swing'
+    neutral_throw = "Neutral Throw"
     up_throw = "Up Throw"
     down_throw = "Down Throw"
     spin_throw = "Spin Throw"
-    crouch = "Crouch"
-    roll = "Roll"
-    roll_boost = "Roll Boost"
-    vault = "Vault"
-    dive = "Dive"
-    climb = "Climb"
-    ledge_grab = "Ledge Grab"
-
-    motion_controls = "Motion Controls"
-    check_point_warping = "Checkpoint Warping"
+    moon_kingdom_low_gravity = 'Moon Kingdom Low Gravity'
+    swim = 'Swim'
+    grab = 'Grab'
+    jaxi_riding = 'Jaxi Riding'
+    scooter_riding = 'Scooter Riding'
+    rocket_floewr = 'Rocket Flower'
+    talk_to_npcs = 'Talk to NPCs'
+    enter_2d_pipes = 'Enter 2D Pipes'
+    p_switches = 'P-Switches'
+    check_point_warping = "Warp to Checkpoints"
+    cappy_flowers = 'Cappy Flowers'
+    scarecrows = 'Scarecrows'
+    notes = 'Notes'
+    wallet = 'Wallet'
+    purple_wallet = 'Purple Wallet'
+    paintings = 'Paintings'
+    odyssey_travel = 'Odyssey Travel'
 
     # Theoretical
     cappy_return_jump = "Cappy Return Jump"
-    cappy_bounce = "Cappy Bounce" # Technically a type of vault just airborne
-    rainbow_spin = "Rainbow Spin"
 
     # Flag
-    beat_bowser_in_cloud = "Beat Bowser in Cloud"
     beat_the_game = "Beat the Game"
 
     # Filler
@@ -307,9 +318,7 @@ class SMOItemData:
     easy_tricks = "Easy Tricks"
     intermediate_tricks = "Intermediate Tricks"
     hard_tricks = "Hard Tricks"
-    easy_glitches = "Easy Glitches"
-    intermediate_glitches = "Intermediate Glitches"
-    hard_glitches = "Hard Glitches"
+    glitches = "Hard Glitches"
 
     # Glitches and Tricks shorthand
     surface_clip = "Surface Clip"
