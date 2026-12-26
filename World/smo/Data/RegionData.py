@@ -1,32 +1,10 @@
 from .ItemData import SMOItemData
 class SMORegion:
-    # Odyssey Regions
-    defunct_odyssey = "Defunct Odyssey"
-    restored_odyssey = "Restored Odyssey"
-    odyssey_interior = "Odyssey Interior"
-    odyssey_sail_cascade = "Odyssey Sail Cascade"
-    odyssey_sail_sand = "Odyssey Sail Sand"
-    odyssey_sails_branch_1 = "Odyssey Sail Lake"
-    odyssey_broken_down = "Odyssey Broken Down"
-    odyssey_repaired_lost = "Odyssey Repaired Lost"
-    odyssey_sail_metro = "Odyssey Sail Metro"
-    odyssey_sails_branch_2 = "Odyssey Sails Snow"
-    odyssey_sail_luncheon = "Odyssey Sail Luncheon"
-    odyssey_repaired_ruined = "Odyssey Repaired Ruined"
-    odyssey_complete = "Odyssey Complete"
-    odyssey_powered_up_dark = "Odyssey Powered Up Dark"
-    odyssey_powered_up_darker = "Odyssey Powered Up Darker"
-
-    menu = "Menu"
-
     # Kingdom Regions
-    cap_kingdom_intro = "Cap Kingdom Intro"
-    cap_kingdom_topper = "Cap Kingdom Topper"
     cap_kingdom = "Cap Kingdom"
     cap_kingdom_moon_rock = "Cap Kingdom Moon Rock"
     cascade_kingdom = "Cascade Kingdom"
     cascade_kingdom_peace = "Cascade Kingdom Peace"
-    cascade_kingdom_revisit = "Cascade Kingdom Revisit"
     cascade_kingdom_moon_rock = "Cascade Kingdom Moon Rock"
     sand_kingdom = "Sand Kingdom"
     night_sand_kingdom = "Night Sand Kingdom"
@@ -40,11 +18,9 @@ class SMORegion:
     wooded_kingdom_moon_rock = "Wooded Kingdom Moon Rock"
     lake_kingdom = "Lake Kingdom"
     lake_kingdom_moon_rock = "Lake Kingdom Moon Rock"
-    cloud_kingdom_boss_fight = "Cloud Kingdom Boss Fight"
-    cloud_kingdom_revisit = "Cloud Kingdom Revisit"
+    cloud_kingdom = "Cloud Kingdom"
     cloud_kingdom_moon_rock = "Cloud Kingdom Moon Rock"
     lost_kingdom = "Lost Kingdom"
-    lost_kingdom_revisit = "Lost Kingdom Revisit"
     lost_kingdom_moon_rock = "Lost Kingdom Moon Rock"
     night_metro_kingdom = "Night Metro Kingdom"
     day_metro_kingdom = "Day Metro Kingdom"
@@ -64,12 +40,8 @@ class SMORegion:
     ruined_kingdom = "Ruined Kingdom"
     ruined_kingdom_moon_rock = "Ruined Kingdom Moon Rock"
     bowsers_kingdom = "Bowser's Kingdom"
-    infiltrate_bowsers_castle = "Infiltrate Bowser's Castle"
-    bowser_kingdom_smart_bombing = "Bowser's Kingdom Smart Bombing"
-    bowser_kingdom_mecha_broodal = "Bowser's Kingdom Mecha Broodal"
     bowser_kingdom_peace = "Bowser's Kingdom Peace"
     bowser_kingdom_moon_rock = "Bowser's Kingdom Moon Rock"
-    moon_kingdom = "Moon Kingdom"
     moon_kingdom_peace = "Moon Kingdom Peace"
     moon_kingdom_moon_rock = "Moon Kingdom Moon Rock"
     mushroom_kingdom = "Mushroom Kingdom"
@@ -82,7 +54,6 @@ class SMORegion:
     darker_side = "Darker Side"
 
     # Sub Area Regions
-    top_hat_tower = "Top Hat Tower"
     frog_pond = "Frog Pond"
     poison_tides = "Poison Tides"
     push_block = "Push-Blocks"
@@ -433,3 +404,107 @@ class SMORegion:
     fork_flickin_regional_coins = 'Fork Flickin Regional Coins'
     moon_cave_regional_coins = 'Moon Cave Regional Coins'
     peachs_castle_regional_coins = "Peach's Castle Regional Coins"
+
+    # Odyssey Checkpoints
+    cap_kingdom_odyssey = 'Cap Kingdom Odyssey'
+    cascade_kingdom_odyssey = 'Cascade Kingdom Odyssey'
+    sand_kingdom_odyssey = 'Sand Kingdom Odyssey'
+    lake_kingdom_odyssey = 'Lake Kingdom Odyssey'
+    wooded_kingdom_odyssey = 'Wooded Kingdom Odyssey'
+    cloud_kingdom_odyssey = 'Cloud Kingdom Odyssey'
+    lost_kingdom_odyssey = 'Lost Kingdom Odyssey'
+    metro_kingdom_odyssey = 'Metro Kingdom Odyssey'
+    snow_kingdom_odyssey = 'Snow Kingdom Odyssey'
+    seaside_kingdom_odyssey = 'Seaside Kingdom Odyssey'
+    luncheon_kingdom_odyssey = 'Luncheon Kingdom Odyssey'
+    ruined_kingdom_odyssey = 'Ruined Kingdom Odyssey'
+    bowser_kingdom_odyssey = 'Bowser Kingdom Odyssey'
+    moon_kingdom_odyssey = 'Moon Kingdom Odyssey'
+    mushroom_kingdom_odyssey = 'Mushroom Kingdom Odyssey'
+    dark_side_odyssey = 'Dark Side Odyssey'
+    darker_side_odyssey = 'Darker Side Odyssey'
+
+    # Checkpoint Regions
+    central_plaze_checkpoint = 'Central Plaza Checkpoint'
+    top_hat_tower_checkpoint = 'Top Hat Tower Checkpoint'
+    stone_bridge_checkpoint = 'Stone Bridge Checkpoint'
+    fossil_falls_heights_checkpoint = 'Fossil Fall Heights Checkpoint'
+    top_of_the_big_stump_checkpoint = 'Top of the Big Stump Checkpoint'
+    jaxi_ruins_checkpoint = 'Jaxi Ruins Checkpoint'
+    moe_eye_habitat_checkpoint = 'Moe-Eye Habitat Checkpoint'
+    southwestern_floating_island_checkpoint = 'Southwestern Floating Island Checkpoint'
+    tosterena_northwest_reaches_checkpoint = 'Tosterena Northwest Reaches Checkpoint'
+    tosterena_ruins_entrance_checkpoint = 'Tosterena Ruins Entrance Checkpoint'
+    tosterena_ruins_round_tower_checkpoint = 'Tosterene Ruins Round Tower Checkpoint'
+    tosterena_ruins_sand_pillar_checkpoint = 'Tosterena Ruins Sand Pillar Checkpoint'
+    tosterena_town_checkpoint = 'Tosterena Town Checkpoint'
+    desert_oasis_checkpoint = 'Desert Oasis Checkpoint'
+    courtyard_checkpoint = 'Courtyard Checkpoint'
+    underwater_entrance_checkpoint = 'Underwater Entrance Checkpoint'
+    viewing_balcony_checkpoint = 'Viewing Balcony Checkpoint'
+    water_plaza_display_window_checkpoint = 'Water Plaza Display Window Checkpoint'
+    water_plaza_entrance_checkpoint = 'Water Plaza Entrance Checkpoint'
+    water_plaza_terrace_checkpoint = 'Water Plaza Terrace Checkpoint'
+    forest_charging_station_checkpoint = 'Forest Charging Station Checkpoint'
+    iron_mountain_path_station_8_checkpoint = 'Iron Mountain Path Station 8 Checkpoint'
+    iron_road_entrance_checkpoint = 'Iron Road: Entrance Checkpoint'
+    iron_road_halfway_point_checkpoint = 'Iron Road: Halfway Point Checkpoint'
+    observation_deck_checkpoint = 'Observation Deck Checkpoint'
+    secret_flower_field_entrance = 'Secret Flower Field Entrance'
+    sky_garden_tower_checkpoint = 'Sky Garden Tower Checkpoint'
+    summit_path_checkpoint = 'Summit Path Checkpoint'
+    iron_cage_checkpoint = 'Iron Cage Checkpoint'
+    mountainside_platform_checkpoint = 'Mountainside Platform Checkpoint'
+    rocky_mountain_summit_checkpoint = 'Rocky Mountain Summit Checkpoint'
+    swamp_hill_checkpoint = 'Swamp Hill Checkpoint'
+    city_outskirts_checkpoint = 'City Outskirts Checkpoint'
+    construction_access_checkpoint = 'Construction Access Checkpoint'
+    construction_site_checkpoint = 'Construction Site Checkpoint'
+    heliport_checkpoint = 'Heliport Checkpoint'
+    isolated_rooftop_checkpoint = 'Isolated Rooftop Checkpoint'
+    main_street_entrance_checkpoint = 'Main Street Entrance Checkpoint'
+    mayor_paulines_commemorative_park_checkpoint = 'Mayor Pauline Commemorative Park Checkpoint'
+    new_donk_city_hall_plaza_checkpoint = 'New Donk City Hall Plaza Checkpoint'
+    new_donk_city_hall_rooftop_checkpoint = 'New Donk City Hall Rooftop Checkpoint'
+    outdoor_cafe_checkpoint = 'Outdoor Cafe Checkpoint'
+    rooftop_garden_checkpoint = 'Rooftop Garden Checkpoint'
+    above_the_ice_well_checkpoint = 'Above the Ice Well Checkpoint'
+    snow_kingdom_clifftop_checkpoint = 'Snow Kingdom Clifftop Checkpoint'
+    corner_of_the_freezing_sea_checkpoint = 'Corner of the Freezing Sea Checkpoint'
+    beach_house_checkpoint = 'Beach House Checkpoint'
+    diving_platform_checkpoint = 'Diving Platform Checkpoint'
+    glass_palace_checkpoint = 'Glass Palace Checkpoint'
+    hot_spring_island_checkpoint = 'Hot Spring Island Checkpoint'
+    lighthouse_checkpoint = 'Lighthouse Checkpoint'
+    ocean_trench_east_checkpoint = 'Ocean Trench East Checkpoint'
+    ocean_trench_west_checkpoint = 'Ocean Trench West Checkpoint'
+    rolling_canyon_checkpoint = 'Rolling Canyon Checkpoint'
+    above_rolling_canyon_checkpoint = 'Above Rolling Canyon Checkpoint'
+    floating_sky_island_checkpoint = 'Floating Sky Island Checkpoint'
+    meat_plateau_checkpoint = 'Meat Plateau Checkpoint'
+    path_to_the_meat_plateau_checkpoint = 'Path to the Meat Plateau Checkpoint'
+    peronza_plaza_checkpoint = 'Peronza Plaza Checkpoint'
+    remote_island_in_the_lava_checkpoint = 'Remote Island in the Lava Checkpoint'
+    salt_pile_isle_checkpoint = 'Salt-Pile Isle Checkpoint'
+    start_of_the_peak_climb_checkpoint = 'Start of the Peak Climb Checkpoint'
+    top_of_the_peak_climb_checkpoint = 'Top of the Peak Climb Checkpoint'
+    volcano_cave_entrance_checkpoint = 'Volcano Cave Entrance Checkpoint'
+    beneath_the_keep_checkpoint = 'Beneath the Keep Checkpoint'
+    inner_wall_checkpoint = 'Inner Wall Checkpoint'
+    island_in_the_sky_checkpoint = 'Island in the Sky Checkpoint'
+    main_courtyard_checkpoint = 'Main Courtyard Checkpoint'
+    main_courtyard_entrance_checkpoint = 'Main Courtyard Entrance Checkpoint'
+    outer_wall_checkpoint = 'Outer Wall Checkpoint'
+    second_courtyard_checkpoint = ' Second Courtyard Checkpoint'
+    showdown_arena_checkpoint = 'Showdown Arena Checkpoint'
+    souveneir_shop_checkpoint = 'Souveneir Shop Checkpoint'
+    third_courtyard_front_checkpoint = 'Third Courtyard (Front) Checkpoint'
+    third_courtyard_rear_checkpoint = 'Third Courtyard (Rear) Checkpoint'
+    ever_after_hill_checkpoint = 'Ever After Hill Checkpoint'
+    quiet_wall_checkpoint = 'Quiet Wall Checkpoint'
+    ringing_bells_plateau_checkpoint = 'Ringing-Bells Plateau Checkpoint'
+    wedding_hall_checkpoint = 'Wedding Hall Checkpoint'
+    goomba_woods_checkpoint = 'Goomba Woods Checkpoint'
+    mushroom_pond_checkpoint = 'Mushroom Pond Checkpoint'
+    peachs_castle_main_entrance_checkpoint = 'Peachs Castle Main Entrance Checkpoint'
+    yoshi_house_checkpoint = 'Yoshis House Checkpoint'
