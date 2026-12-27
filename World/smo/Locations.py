@@ -1,7 +1,6 @@
-from BaseClasses import Location
 from .Data.LocationData import SMOLocationData
 from .Data.RuleData import SMOKingdoms
-from .Data.RegionData import SMORegion
+from .Data.RegionData import SMORegionData
 from .Options import Goal
 from enum import StrEnum, IntEnum
 
@@ -23,7 +22,7 @@ loc_Cap = {
         SMOLocationData.frog_jumping_from_the_top_deck: 815,
         SMOLocationData.cap_kingdom_timer_challenge_1: 861,
         SMOLocationData.good_evening_captain_toad: 227,
-        # SMOLocationData.shopping_in_bonneton: 230,
+        SMOLocationData.shopping_in_bonneton: 230,
 }
 
 

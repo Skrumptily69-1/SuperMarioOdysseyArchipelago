@@ -1,7 +1,7 @@
 from types import NoneType
 from typing import Optional, Any
 from BaseClasses import Region, Entrance, EntranceType, CollectionState
-from . import SMOOptions
+from .Options import SMOOptions
 from .Data.RuleData import SMORuleCondition, SMORuleOperation, SMOKingdoms, glitches, SMOEntranceDataType
 from .Data.EntranceData import SMOEntranceData
 from .Data.ItemData import SMOItemData

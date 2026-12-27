@@ -1,4 +1,3 @@
-
 class SMOItemData:
     # Moons
     cap_power_moon = 'Cap Power Moon'
@@ -294,15 +293,12 @@ class SMOItemData:
     paintings = 'Paintings'
     odyssey_travel = 'Odyssey Travel'
 
-    # Theoretical
-    cappy_return_jump = "Cappy Return Jump"
-
     # Flag
     beat_the_game = "Beat the Game"
 
     # Filler
     coins = "Coins"
-    coins_placed = "Coins "
+    coins_placed = "Coins"
     life_heart = "Life Heart"
     life_up_heart = "Life-Up Heart"
 
