@@ -282,28 +282,45 @@ regional_coin_types = {
 }
 
 abilities = {
-    SMOItemData.jump: 65,
-    SMOItemData.double_jump: 66,
-    SMOItemData.triple_jump: 67,
-    SMOItemData.side_flip: 68,
-    SMOItemData.back_flip: 69,
-    SMOItemData.long_jump: 70,
-    SMOItemData.wall_jump: 71,
-    SMOItemData.spin: 72,
-    SMOItemData.spin_jump: 73,
-    SMOItemData.ground_pound: 74,
-    SMOItemData.ground_pound_jump: 75,
-    SMOItemData.cap_throw: 76,
-    SMOItemData.up_throw: 77,
-    SMOItemData.down_throw: 78,
-    SMOItemData.spin_throw: 79,
-    SMOItemData.crouch: 80,
-    SMOItemData.roll: 81,
-    SMOItemData.roll_boost: 82,
-    SMOItemData.vault: 83,
-    SMOItemData.dive: 84,
-    SMOItemData.climb: 85,
-    SMOItemData.ledge_grab: 86,
+    SMOItemData.jump : 65,
+    SMOItemData.double_jump : 66,
+    SMOItemData.triple_jump : 67,
+    SMOItemData.back_flip : 68,
+    SMOItemData.long_jump : 69,
+    SMOItemData.vault : 70,
+    SMOItemData.side_flip : 71,
+    SMOItemData.ground_pound_jump : 72,
+    SMOItemData.roll : 73,
+    SMOItemData.roll_boost : 74,
+    SMOItemData.crouch : 75,
+    SMOItemData.ground_pound : 76,
+    SMOItemData.dive : 77,
+    SMOItemData.spin : 78,
+    SMOItemData.wall_jump : 79,
+    SMOItemData.ledge_grab : 80,
+    SMOItemData.climb : 81,
+    SMOItemData.swing : 82,
+    SMOItemData.neutral_throw : 83,
+    SMOItemData.up_throw : 84,
+    SMOItemData.down_throw : 85,
+    SMOItemData.spin_throw : 86,
+    SMOItemData.moon_kingdom_low_gravity : 87,
+    SMOItemData.swim : 88,
+    SMOItemData.grab : 89,
+    SMOItemData.jaxi_riding : 90,
+    SMOItemData.scooter_riding : 91,
+    SMOItemData.rocket_floewr : 92,
+    SMOItemData.talk_to_npcs : 93,
+    SMOItemData.enter_2d_pipes : 94,
+    SMOItemData.p_switches : 95,
+    SMOItemData.check_point_warping : 96,
+    SMOItemData.cappy_flowers : 97,
+    SMOItemData.scarecrows : 98,
+    SMOItemData. notes : 99,
+    SMOItemData.wallet : 100,
+    SMOItemData.purple_wallet : 101,
+    SMOItemData.paintings : 102,
+    SMOItemData.odyssey_travel : 103
 }
 
 world_list = [
@@ -351,21 +368,14 @@ difficulty_items = {
     SMOItemData.easy_tricks: 8002,
     SMOItemData.intermediate_tricks: 8003,
     SMOItemData.hard_tricks: 8004,
-    SMOItemData.easy_glitches: 8005,
-    SMOItemData.intermediate_glitches: 8006,
-    SMOItemData.hard_glitches: 8007,
+    SMOItemData.glitches : 8005
 }
 
 option_value_to_trick_item = [
     SMOItemData.easy_tricks,
     SMOItemData.intermediate_tricks,
     SMOItemData.hard_tricks,
-]
-
-option_value_to_glitch_item = [
-    SMOItemData.easy_glitches,
-    SMOItemData.intermediate_glitches,
-    SMOItemData.hard_glitches,
+    SMOItemData.glitches
 ]
 
 #region Kingdom Location to Hint ID

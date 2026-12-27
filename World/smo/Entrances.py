@@ -3,9 +3,9 @@ from typing import Any, Optional
 from BaseClasses import Entrance, EntranceType, Region
 from .Data.ItemData import SMOItemData
 from .Data.LocationData import SMOLocationData
-from .Data.RuleData import SMORuleCondition, SMORuleOperation, SMOEntranceDataType
+from .Data.RuleData import SMORuleData
 from .Data.EntranceData import SMOEntranceData
-from .Data.RegionData import SMORegion
+from .Data.RegionData import SMORegionData
 from .Rules import create_access_rule
 
 def get_multi_entrance_type(entrance_name: str, internal_name : str, internal_stage: str, types: tuple[str, str, str] = ("entrance", "exit", "")) -> str:
