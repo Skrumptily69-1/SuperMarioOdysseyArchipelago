@@ -2,7 +2,7 @@ from BaseClasses import CollectionState
 
 from .Items import outfits, shop_items, moon_types
 from .Locations import  regional_coin_groups, regional_sub_area_to_kingdom, multi_moons, story_moons
-from .Data.RegionData import SMORegion
+from .Data.RegionData import SMORegionData
 from .Data.EntranceData import SMOEntranceData
 
 def count_moons(state: CollectionState, kingdom : str, player: int) -> int:

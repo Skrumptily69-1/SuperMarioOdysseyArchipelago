@@ -5,7 +5,7 @@ from typing import Any
 from BaseClasses import Location
 from worlds.generic.Rules import set_rule, add_rule
 from . import regional_coin_table, regional_coin_groups, regional_coin_groups_table
-from .Data.RegionData import SMORegion
+from .Data.RegionData import SMORegionData
 from .Data.ItemData import SMOItemData
 from .Data.EntranceData import SMOEntranceData
 from .Data.LocationData import SMOLocationData

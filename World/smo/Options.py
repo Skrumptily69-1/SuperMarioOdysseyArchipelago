@@ -1,7 +1,20 @@
 from dataclasses import dataclass
 
-from Options import Toggle, Choice, FreeText, Range, PerGameCommonOptions, DeathLink, NamedRange
+from Options import Toggle, Choice, FreeText, Range, PerGameCommonOptions, DeathLink, NamedRange, OptionGroup
 
+class StartingPosition(Choice):
+    """ 
+Vanilla [DEFAULT] #A new file starts where the Odyssey drops Mario off, as normal.
+Overworld #A new file starts at a random sub-area exit in the first kingdom instead of at the Odyssey.
+Max #A new file starts at a random sub-area exit in the first kingdom, or inside a sub-area you can still walk back out of.
+Odyssey # A new save file starts inside the Odyssey, so you do not see what kingdom you are in until you step outside.    
+    """
+    display_name = 'Starting Position'
+    vanilla = 0
+    overworld = 1
+    max = 2
+    odyssey = 3
+    default = 0
 
 class Goal(Choice):
     """Sets the completion goal. This is the kingdom you must get the last story multi moon in to win the game.
@@ -15,6 +28,48 @@ class Goal(Choice):
     option_dark = 15
     option_darker = 16
     default = 13  # default to moon
+
+class RandomizePaintings(Choice):
+    """
+    Determines how paintings are randomized.
+    Disabled: No paintings are random
+    Core: The standard 10 paintings
+    Extre: All 16 kingdoms have paintings and are randomized with one another
+    """
+    display_name = "Randomize Paintings"
+    disabled = 0
+    core = 1
+    extra = 2
+    default = 0
+
+class RandomizeKingdomOrder(Toggle):
+    """Randomizes the Kingdom Order"""
+    display_name = "Randomize Kingdom Order"
+
+class LoadingZones(Choice):
+    """Determines how Loading Zones are Randomized
+    Off: Loading Zones keep their original destination
+    Small Chains: Loading Zones are connected in shorter sequences
+    Standard: Loading Zones are connected in standard sequences
+    Long Chains: Loading Zones are connected in longer sequences
+    Limited: Loading Zones swap sub-areas but never connect
+    """
+    display_name = "Loading Zone Randomization"
+    off = 0
+    small_chains = 1
+    standard = 2
+    long_chains = 3
+    limited = 4
+    default = 2
+
+class LogicLevel(Choice):
+    """Determines what Logic Difficulty is played on"""
+    display_name = "Logic Level"
+    beginner = 0
+    advanced = 1
+    expert = 2
+    glitched = 3
+    default = 1
 
 class StorySanity(Choice):
     """Adds story progression moons to the pool."""
@@ -60,30 +115,15 @@ class RandomizeMoonColors(Choice):
     default = 0
     #visibility = 0b1101
 
-class RandomizeMoonCount(Choice):
-    """Randomizes each kingdom's moon count.
-    same total: Moon counts still add up to 124 like in the base game.
-    lock ruined: Moon counts still add up to 124, but ruined kingdom is always a 3 moon requirement.
-    moderate: Up to +25% and down to -20% of normal per kingdom counts.
-    extreme: Up to 200% of normal count.
+class MoonRequirement(Range):
     """
-    display_name = "Randomize Moon Requirements"
-    #visibility = 0b1101
-    option_same_total = 1
-    option_same_total_lock_ruined = 2
-    option_moderate = 3
-    option_extreme = 4
-    option_off = 0
-    default = 0
+    How many total moons you need to beat the game
+    """
+    display_name = "Moon Requirement"
+    range_start = 1
+    range_end = 657
+    default = 124
 
-class CaptureSanity(Toggle):
-    """Randomizes Captures.
-    Warning this is an experimental feature!
-    NOT ALL Captures have logic, use at YOU OWN RISK!
-    Logic for post game is still missing.
-    """
-    display_name = "Randomize Captures"
-    #visibility = 0b1101
 
 class ExtraMoons(NamedRange):
     """
@@ -105,33 +145,27 @@ class ExtraMoons(NamedRange):
 
     default = 120  # default to some
 
-class TrickJumpLogic(Choice):
+class RequirementDifficulty(Choice):
     """
-        Difficulty of trick jumps and skips considered as in logic.
-
+    Easy: kingdoms with fewer moons and earlier kingdoms need fewer.
+    Normal: vanilla requirement distribution.
+    Hard: kingdoms with fewer moons and earlier kingdoms need more, capped at 30% of each kingdom’s moons.
+    Harder: randomly assigns each eligible kingdom 0 to 40% of its moons, preserving the total.
+    Hardest: randomly assigns each eligible kingdom 0 to 60% of its moons, preserving the total.
+    Insane: randomly assigns each eligible kingdom 0 to 80% of its moons, preserving the total.
+    Max: randomly assigns each eligible kingdom 0 to its max moons, preserving the total.
     """
-    display_name = "Trick Jump and Skip Logic"
+    display_name = "Requirement Difficulty"
+    easy = 0
+    normal = 1
+    hard = 2
+    harder = 3
+    hardest = 4
+    insane = 5
+    max = 6
+    default = 1
 
-    option_off = 0
-    option_easy = 1
-    option_intermediate = 2
-    option_hard = 3
 
-    default = 0  # default to off
-
-class GlitchLogic(Choice):
-    """
-        Difficulty of clips and glitches considered as in logic.
-    """
-
-    display_name = "Glitch and Clip Logic"
-
-    option_off = 0
-    option_easy = 1
-    option_intermediate = 2
-    option_hard = 3
-
-    default = 0  # default to off
 
 class SMODeathLink(DeathLink):
     __doc__ = DeathLink.__doc__ + "\n    In Super Mario Odyssey, Mario dying in any way sends a death and receiving a death causes Mario to die where he stands."
@@ -149,7 +183,7 @@ class SMORegionalCoinSanity(Choice):
     default = 0
     display_name = "Randomize Regional Coins"
 
-class SMOAbilityRando(Toggle):
+class AbilitySanity(Toggle):
     """
         Add Abilities to the pool.
         This includes all of Mario's default movement options.
@@ -157,16 +191,44 @@ class SMOAbilityRando(Toggle):
 
     display_name = "Randomize Abilities"
 
-class SMOEntranceRando(Choice):
+class CaptureSanity(Toggle):
+    """Randomizes Captures.
+    Warning this is an experimental feature!
+    NOT ALL Captures have logic, use at YOU OWN RISK!
+    Logic for post game is still missing.
     """
-        Randomizes Sub-Area Loading Zones
-        Shuffle: shuffles sub-area entrances among themselves
-        Chaos: sub-area entrances and exits no longer lead to the same place
-         and are randomized separately.
+    display_name = "Randomize Captures"
+    #visibility = 0b1101
+
+class WorldPeace(Choice):
     """
-    option_off = 0
-    option_shuffle = 1
-    option_chaos = 2
+    Story Progression: The Chapel Door only needs the moon requirements.
+    On Kingdom Complete: The chapel door stays shut until you leave for every kingdom, but leaving a kingdom for another one automatically brings it to peace
+    Required: The chapel door stays shut until world peace is achieved in every kingdom.
+    """
+    display_name = "World Peace"
+    story_progression = 0
+    kingdom_complete = 1
+    required = 2
+    default = 0
+
+class MoonRockKey(Toggle):
+    """Each Moon Rock kingdom has a randomized kingdom moon that must be found before Mario can open that kingdom’s Moon Rock."""
+    display_name = "Moon Rock Key"
+
+class StartingInventory(Choice):
+    """
+    Scarce: Start with just a single jump and a cap throw.
+    Normal: Start with 2 captures and an extra ability
+    Plentiful: Start with 4 captures and 2 extra abilities.
+    """
+    display_name = "Starting Inventory"
+    scarce = 0
+    normal = 1
+    plenitful = 2
+    default = 1
+
+
 
 
 @dataclass
@@ -174,15 +236,24 @@ class SMOOptions(PerGameCommonOptions):
     goal: Goal
     story : StorySanity
     regional_coins : SMORegionalCoinSanity
-    trick_logic : TrickJumpLogic
-    glitch_logic : GlitchLogic
+    trick_logic : LogicLevel
     extra_moons : ExtraMoons
     shop_sanity : ShopSanity
     # replace: ReplaceUnneededMoons
     colors : RandomizeMoonColors
-    counts : RandomizeMoonCount
+    requirements : 
     capture_sanity : CaptureSanity
-    ability_sanity : SMOAbilityRando
-    entrance_randomization : SMOEntranceRando
+    ability_sanity : AbilitySanity
+    entrance_randomization : LoadingZones
     death_link : SMODeathLink
 
+option_groups = [
+    OptionGroup(
+        "Core Randomization",
+        [Goal, StartingPosition, RandomizePaintings, RandomizeKingdomOrder, LoadingZones, LogicLevel, MoonRequirement, ExtraMoons, RequirementDifficulty, DeathLink, StartingInventory] 
+    ),
+    OptionGroup(
+        "Sanities"
+        [ShopSanity, StorySanity, CaptureSanity, SMORegionalCoinSanity, AbilitySanity, MoonRocks, MoonRockKey, WorldPeace]
+    )
+]

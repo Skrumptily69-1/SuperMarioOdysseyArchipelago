@@ -5,7 +5,7 @@ from typing import Mapping, Any, TextIO
 from schema import Optional
 
 from .Data.EntranceData import SMOEntranceData
-from .Data.RegionData import SMORegion
+from .Data.RegionData import SMORegionData
 from .Data.ItemData import SMOItemData
 from .Data.RuleData import kingdom_name_to_id, SMOKingdoms
 from .Options import SMOOptions
