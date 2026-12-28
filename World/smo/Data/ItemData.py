@@ -293,8 +293,17 @@ class SMOItemData:
     paintings = 'Paintings'
     odyssey_travel = 'Odyssey Travel'
 
+    #Logic Items
+    free = "Free"
+    impossible = "Impossible"
+    any_throw = "Any Throw"
+    turnip = "Turnip"
+    nut = "Nut"
+
+
     # Flag
     beat_the_game = "Beat the Game"
+    beat_bowser_in_cloud = "Beat Bowser in Cloud"
 
     # Filler
     coins = "Coins"
